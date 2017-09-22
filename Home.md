@@ -8,7 +8,7 @@ graph can be used in two ways:
     _usage: ./graph -xWidth -yHeigt -sStyle -h -l file_
 The simplest form of usage is: 
     _./graph file _
-which uses standard values for the size and symbol.
+which uses standard values.
 You can also specify the size of the graph and the symbol used to plot the data points, e.g.:
     _./graph -x100 -y40 -s* dataset.txt_
 that will produce a graph being 100 characters wide and 40 characters high with asterisks as data points.
@@ -22,11 +22,12 @@ prints licence information.
     will work provided that myprogram has included the _graph.h_ header file
 
 ## Flags
-* -xN - where N must be a number between 0 and 1000 (WMAX)
-* -yN - where N must be a number between 0 and 500 (HMAX)
-* -sS - where S must be a symbol that can be entered via the terminal. If you have a unicode terminal, unicode characters might work, otherwise standard ASCII is the limitation. If characters outside of standard ASCII are used, the graph will most likely print _?_ instead.
+* -xN - Sets width of graph to N characters. N must be a number between 0 and 1000 (WMAX)
+* -yN - Sets height of graph to N characters. N must be a number between 0 and 500 (HMAX)
+* -sS - Sets style of data points to S. S must be a symbol that can be entered via the terminal. If you have a unicode terminal, unicode characters might work, otherwise standard ASCII is the limitation. If characters outside of standard ASCII are used, the graph will most likely print _?_ instead.
+* -cC - Sets compression scheme to C. C can be s for selection or a for average. 
 * -h - displays the help information
-* -l - displays the licence information
+* -l - displays the license information
 
 ## Data files
 graph is very tolerant for file formats as it skips everything that cannot be converted into a float and finds everything that can be converted into a float on a character by character basis. There might of course be cases that will mess the loading process up, but I have tested graph with the following types of files with appropriate results:
@@ -39,4 +40,4 @@ graph is very tolerant for file formats as it skips everything that cannot be co
 
 ## Known limitations
 * Since _graph_ works with discrete values, i.e. character positions on screen, rounding errors will occur sometimes. If a small size is used values that are below zero might be printed "above" the x-axis. The labels on the y-axis are also prone to rounding errors for smaller size graphs. 
-* Large datasets (larger than the width of the graph) will be compressed to fit the graph by averaging together values. This can, depending on the level of compression needed, result in graphs showing values that are not in the original set.
+* Large datasets (larger than the width of the graph) will be compressed to fit the graph by selecting values at appropriate intervals or by averaging together values. This can, depending on the level of compression needed, result in graphs showing values that are not in the original set or graphs lacking values from the original set.
