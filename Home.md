@@ -21,8 +21,8 @@ You can also specify the size of the graph and the symbol used to plot the data 
 that will produce a graph being 100 characters wide and 40 characters high with asterisks as data points.
 
 There are two ways of compressing data sets that are larger than the width of the screen.
-    - Averaging - for data set size X and screen width Y, let y = the average of X/Y values in data set.
-    - Selecting - for data set size X and screen width Y, let y = select every X/Yth value from data set.
+    * Averaging - for data set size X and screen width Y, let y = the average of X/Y values in data set.
+    * Selecting - for data set size X and screen width Y, let y = select every X/Yth value from data set.
     
     ./graph -ca_ or _./graph -cs
 
