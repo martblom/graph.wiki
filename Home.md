@@ -38,7 +38,7 @@ graph can be used in two ways:
 
 * Included in a project by including the header file and linking the corresponding object file.
 
-    gcc -o myprogram myprogram.c graph.o
+        gcc -o myprogram myprogram.c graph.o
 
 will work provided that myprogram has included the _graph.h_ header file
 
