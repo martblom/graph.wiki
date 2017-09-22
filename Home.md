@@ -6,22 +6,27 @@ graph is a command line tool that can visualise any one-dimensional data set con
 graph can be used in two ways:
 * Standalone from the terminal in which case it works with the file specified on the command line
     _usage: ./graph -xWidth -yHeigt -sStyle -cCopmression -h -l file_
+
 The simplest form of usage is: 
     _./graph file _
 which uses standard values.
+
 You can also specify the size of the graph and the symbol used to plot the data points, e.g.:
     _./graph -x100 -y40 -s* dataset.txt_
 that will produce a graph being 100 characters wide and 40 characters high with asterisks as data points.
+
 There are two ways of compressing data sets that are larger than the width of the screen.
     - Averaging - for data set size X and screen width Y, let y = the average of X/Y values in data set.
     - Selecting - for data set size X and screen width Y, let y = select every X/Yth value from data set.
-
     _./graph -ca_ or _./graph -cs_
+
 To get help, use _-h_
     _./graph -h_
-prints help information. If _-h_ is used, all other flags are ignored
+If _-h_ is used, all other flags are ignored
+
 To print license information
     _./graph -l_
+
 * Included in a project by including the header file and linking the corresponding object file.
     _gcc -o myprogram myprogram.c graph.o_
     will work provided that myprogram has included the _graph.h_ header file
