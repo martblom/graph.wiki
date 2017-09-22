@@ -6,7 +6,7 @@
 graph can be used in two ways:
 * Standalone from the terminal in which case it works with the file specified on the command line
 
-    ./graph -xWidth -yHeigt -sStyle -cCopmression -h -l file
+        ./graph -xWidth -yHeigt -sStyle -cCopmression -h -l file
 
 The simplest form of usage is:
 
