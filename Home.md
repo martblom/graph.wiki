@@ -1,4 +1,4 @@
-### Welcome to the graph wiki!
+# Welcome to the graph wiki!
 
 graph is a command line tool that can visualise any one-dimensional data set consisting of float values. The values must be separated, but any delimiter will do and you can mix various delimiters within one data file. You can even feed the program random data, binary files or whatever and it extracts all possible float values from the file and displays them as a graph in the terminal.
 
