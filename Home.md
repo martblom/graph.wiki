@@ -15,6 +15,7 @@ that will produce a graph being 100 characters wide and 40 characters high with 
 There are two ways of compressing data sets that are larger than the width of the screen.
     - Averaging - for data set size X and screen width Y, let y = the average of X/Y values in data set.
     - Selecting - for data set size X and screen width Y, let y = select every X/Yth value from data set.
+
     _./graph -ca_ or _./graph -cs_
 To get help, use _-h_
     _./graph -h_
