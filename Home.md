@@ -5,7 +5,7 @@
 ## Usage
 graph can be used in two ways:
 * Standalone from the terminal in which case it works with the file specified on the command line
-    
+
     ./graph -xWidth -yHeigt -sStyle -cCopmression -h -l file
 
 The simplest form of usage is:
@@ -40,7 +40,7 @@ To print license information
 
     gcc -o myprogram myprogram.c graph.o
 
-    will work provided that myprogram has included the _graph.h_ header file
+will work provided that myprogram has included the _graph.h_ header file
 
 ## Flags
 * -xN - Sets width of graph to N characters. N must be a number between 0 and 1000 (WMAX)
