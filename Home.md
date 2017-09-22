@@ -20,23 +20,23 @@ graph can be used in two ways:
  
     that will produce a graph being 100 characters wide and 40 characters high with asterisks as data points.
 
-There are two ways of compressing data sets that are larger than the width of the screen.
-    * Averaging - for data set size X and screen width Y, let y = the average of X/Y values in data set.
-    * Selecting - for data set size X and screen width Y, let y = select every X/Yth value from data set.
+    There are two ways of compressing data sets that are larger than the width of the screen.
+        * Averaging - for data set size X and screen width Y, let y = the average of X/Y values in data set.
+        * Selecting - for data set size X and screen width Y, let y = select every X/Yth value from data set.
     
-        ./graph -ca 
-    or 
-        ./graph -cs
+            ./graph -ca 
+        or 
+            ./graph -cs
 
-    To get help, use _-h_
+        To get help, use _-h_
 
-        ./graph -h
+            ./graph -h
 
-    If _-h_ is used, all other flags are ignored
+        If _-h_ is used, all other flags are ignored
 
-    To print license information
+        To print license information
 
-        ./graph -l
+            ./graph -l
 
 * Included in a project by including the header file and linking the corresponding object file.
 
