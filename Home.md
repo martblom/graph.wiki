@@ -24,6 +24,7 @@ graph can be used in two ways:
     
         ./graph -ca 
     or 
+
         ./graph -cs
 
     To get help, use _-h_
